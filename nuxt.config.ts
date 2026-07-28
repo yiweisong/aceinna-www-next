@@ -14,6 +14,22 @@ export default defineNuxtConfig({
     },
   },
   pruvious: {
+    language: {
+      // List of supported languages in the CMS
+      supported: [
+        { code: 'en', name: 'English' },
+        { code: 'zh', name: '中文' },
+      ],
+
+      // Default language
+      primary: 'en',
+
+      // Whether to prefix the primary language in the URL
+      prefixPrimary: false,
+
+      // The local storage key to store the active language
+      localStorageKey: 'language',
+    },
     jwt: {
       secretKey: "bMnbI6SJJBhG5aZLeZUVOGUnSFBUWfpiNB9d_McE-8w79oHkwHK5lNPgaqDe6-VZ"
     },
